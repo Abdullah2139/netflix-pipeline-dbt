@@ -1,0 +1,9 @@
+CREATE OR REPLACE STORAGE INTEGRATION s3_init
+  TYPE = EXTERNAL_STAGE
+  STORAGE_PROVIDER = S3
+  ENABLED = TRUE
+  STORAGE_AWS_ROLE_ARN = '---'
+  STORAGE_ALLOWED_LOCATIONS = ('s3://netflix-movie-dataset-khan')
+  COMMENT = 'Creating connection to S3';
+
+DESC INTEGRATION s3_init;
